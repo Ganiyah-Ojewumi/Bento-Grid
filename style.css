@@ -1,0 +1,247 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    line-height: 29px;
+    font-weight: lighter;
+}
+h1{
+    margin: 0px;
+}
+h4{
+    margin: 0px;
+}
+h6{
+    margin: 0px;
+}
+.container{
+    background-color: rgb(244, 250, 250);
+    border-radius: 5px;
+    padding: 50px;
+    /* height: calc(100vh - 100px); */
+}
+.parent{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 10px;
+    max-width: 865px;
+    margin: auto;
+}
+.left-div{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    max-width: 200px;
+}
+.right-div{
+    display: grid;
+    grid-template-rows: 2fr 1fr;
+    gap: 10px;
+}
+.left-top{
+    background-color: hsl(31, 66%, 93%);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.left-buttom{
+    background-color: hsl(39, 100%, 71%);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.create{
+    width: 120px;
+    height: 70px;
+}
+.content{
+    width: 170px;
+    height: 170px;
+    margin-top: 20px;
+}
+.right-top{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+}
+.right-buttom{
+    display: grid;
+    grid-template-columns: 180px 2fr;
+    gap: 10px;
+}
+.small{
+    background-color: hsl(254, 88%, 90%);
+    border-radius: 10px;
+    padding: 20px;
+}
+.big{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
+.right-buttom-left{
+    display: grid;
+    grid-template-columns: 180px 180px;
+    gap: 10px;
+}
+.right-top-left{
+    background-color: hsl(256, 67%, 59%);
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.tiny1{
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.tiny2{
+    background-color: hsl(39, 100%, 71%);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.box1{
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.box2{
+    background-color: hsl(256, 67%, 59%);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+.purple{
+    color: hsl(256, 67%, 59%);
+}
+.over{
+    color: hsl(0, 0%, 100%);
+    font-weight: lighter;
+    text-align: center;
+}
+.social{
+    color: hsl(0, 0%, 100%);
+    text-align: center;
+    font-size: 40px;
+    font-weight: lighter;
+    line-height: 29px;
+}
+.x{
+    color: hsl(39, 100%, 71%);
+}
+.star{
+    width: 110px;
+    margin-top: 20px;
+}
+.platform{
+    width: 150px;
+    justify-self: center;
+}
+.schedule{
+    width: 140px;
+    height: 80px;
+}
+.post{
+    height: 230px;
+    width: 220px;
+}
+.grow{
+    width: 150px;
+    height: 150px;
+}
+.maintain{
+    font-size: 25px;
+    line-height: 22px;
+    margin-bottom: 10px;
+}
+.growth{
+    width: 130px;
+}
+.followers{
+    color: hsl(0, 0%, 100%);
+    font-size: 29px;
+    font-weight: lighter;
+}
+.create-text{
+    margin-bottom: 20px;
+}
+.manage{
+    font-size: 25px;
+    line-height: 22px;
+}
+.media{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: lighter;
+}
+.optimize{
+    line-height: 15px;
+    font-weight: lighter;
+    color: hsl(0, 0%, 7%)y;
+    font-size: 15px;
+}
+.percent{
+    margin-bottom: 10px;
+    font-size: 35px;
+}
+.faster{
+    margin-bottom: 20px;
+}
+
+@media (max-width:768px){
+    .parent{
+        grid-template-columns: 1fr;
+        max-width: 300px;
+    }
+    .big{
+        grid-template-columns: 1fr;
+    }
+    .right-buttom-left{
+        grid-template-columns: 1fr;
+    }
+    .right-buttom{
+        grid-template-columns: 1fr;
+    }
+    .right-div{
+        order: 1;
+    }
+    .left-div{
+        order: 2;
+        max-width: 100%;
+    }
+    .box1{
+        order: 2;
+    }
+    .box2{
+        order: 1;
+        flex-direction: column;
+    }
+    .right-top{
+        grid-template-columns: 1fr;
+    }
+}
